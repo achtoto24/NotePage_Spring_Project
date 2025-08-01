@@ -1,0 +1,17 @@
+*{
+    margin:0;
+    padding:0;
+}
+
+#footer{
+    background-color:white;
+    padding:10px;
+    text-align:center;
+    position:fixed;
+    font-size:20px;
+    font_weight:bond;
+    font-style:italic;
+    width:100%;
+    bottom:0;
+    left:0;
+}

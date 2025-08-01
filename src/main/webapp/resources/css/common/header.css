@@ -1,0 +1,12 @@
+*{
+    margin : 0;
+    padding : 0;
+}
+
+#header{
+   height:40px;
+    background-color:#FFAF00;
+    padding:15px;
+    font-size:30px;
+    font_weight:bond;
+}
